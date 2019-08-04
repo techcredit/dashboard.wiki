@@ -32,6 +32,9 @@
   - renovate
   - greenkeeper
 
+### Project management
+  - stalebot https://github.com/marketplace/stale
+
 ### Self-host
   - git
     - https://gogs.io/
