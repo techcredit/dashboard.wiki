@@ -19,6 +19,8 @@
     - https://yarnpkg.com/lang/en/docs/workspaces/
     - https://lerna.js.org/
     - https://rushjs.io/
+  - lerna vs pnpm
+    - https://medium.com/pnpm/pnpm-vs-lerna-filtering-in-a-multi-package-repository-1f68bc644d6a
 
 ### NodeJS LTS cycle
   - https://github.com/nodejs/Release
