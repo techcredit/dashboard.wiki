@@ -15,7 +15,8 @@
   - https://nextjs.org/
 
 ### Monorepo
-  - https://rushjs.io/
+  - https://reasonml.chat/t/best-practices-for-using-reasonml-in-a-monorepo/161/7
+    - https://rushjs.io/
 
 ### NodeJS LTS cycle
   - https://github.com/nodejs/Release
