@@ -16,3 +16,6 @@
 
 ### Monorepo
   - https://rushjs.io/
+
+### NodeJS LTS cycle
+  - https://github.com/nodejs/Release
