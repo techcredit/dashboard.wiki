@@ -26,3 +26,5 @@
 ### Self-host
   - git
     - https://gogs.io/
+    - https://blog.gitea.io/2016/12/welcome-to-gitea/
+      - https://gitea.io/en-us/
