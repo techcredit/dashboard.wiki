@@ -7,3 +7,6 @@
 
 ### Router
   - https://reasonml.github.io/reason-react/docs/en/router.html
+
+### Server-side rendering frameworks
+  - https://nextjs.org/
