@@ -22,3 +22,7 @@
 
 ### NodeJS LTS cycle
   - https://github.com/nodejs/Release
+
+### Self-host
+  - git
+    - https://gogs.io/
