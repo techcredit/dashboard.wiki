@@ -16,6 +16,7 @@
 
 ### Monorepo
   - https://reasonml.chat/t/best-practices-for-using-reasonml-in-a-monorepo/161/7
+    - https://yarnpkg.com/lang/en/docs/workspaces/
     - https://lerna.js.org/
     - https://rushjs.io/
 
