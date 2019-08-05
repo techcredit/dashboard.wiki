@@ -2,6 +2,7 @@
   - [future](https://github.com/RationalJS/future) (alternative to Js.Promise)
   - [fnm](https://github.com/Schniz/fnm) (nvm written in Reason)
   - [rely](https://reason-native.com/docs/rely/) (tests framework)
+  - [revery](https://github.com/revery-ui/revery) (native ui for desktop apps)
 
 ### Open source dashboards
   - https://github.com/ColorlibHQ/AdminLTE
