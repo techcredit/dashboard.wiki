@@ -1,3 +1,6 @@
+### ReasonMl
+  - [future](https://github.com/RationalJS/future) (alternative to Js.Promise)
+
 ### Open source dashboards
   - https://github.com/ColorlibHQ/AdminLTE
 
