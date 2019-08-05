@@ -40,6 +40,9 @@
 ### Project management
   - stalebot https://github.com/marketplace/stale
 
+### Tests
+  - [Cypress](https://www.cypress.io/)
+
 ### Self-host
   - git
     - https://gogs.io/
