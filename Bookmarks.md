@@ -45,6 +45,7 @@
 
 ### Project management
   - stalebot https://github.com/marketplace/stale
+  - semantic release https://github.com/semantic-release/semantic-release
 
 ### Tests
   - [Cypress](https://www.cypress.io/)
