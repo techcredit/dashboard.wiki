@@ -50,6 +50,9 @@
 ### Tests
   - [Cypress](https://www.cypress.io/)
 
+### Coverage
+  - [Codecov](https://codecov.io/gh)
+
 ### Self-host
   - git
     - https://gogs.io/
