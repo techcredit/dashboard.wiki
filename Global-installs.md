@@ -5,6 +5,6 @@
 npm install -g pnpm
 
 # npm install create-react-app -g
-npm install --global bs-platform
+pnpm install --global bs-platform@5.1.0-dev.5
 
 ```
