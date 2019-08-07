@@ -7,7 +7,8 @@
 ### Open source dashboards
   - https://github.com/ColorlibHQ/AdminLTE
 
-### Open Source UI component libraries
+### UI and component libraries
+  - https://github.com/brillout/awesome-react-components
   - https://github.com/CraveFood/farmblocks
   - https://v2.grommet.io/
     - tutorial: https://github.com/grommet/grommet-starter-new-app
